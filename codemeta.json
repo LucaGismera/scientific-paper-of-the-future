@@ -1,0 +1,38 @@
+{
+    "@context": "https://w3id.org/codemeta/3.0",
+    "type": "SoftwareSourceCode",
+    "applicationCategory": "Seminar Homework",
+    "author": [
+        {
+            "id": "https://orcid.org/0009-0003-1985-9093",
+            "type": "Person",
+            "affiliation": {
+                "type": "Organization",
+                "name": "UPM"
+            },
+            "email": "luca.mgismera@alumnos.upm.es",
+            "familyName": "Gismera Malumbres",
+            "givenName": "Luca"
+        },
+        {
+            "type": "Role",
+            "schema:author": "https://orcid.org/0009-0003-1985-9093",
+            "roleName": "Student",
+            "startDate": "2021-09-05"
+        }
+    ],
+    "codeRepository": "https://github.com/LucaGismera/scientific-paper-of-the-future",
+    "dateCreated": "2026-03-04",
+    "datePublished": "2026-03-04",
+    "description": "Seminar 3: The Scientific Paper of the Future: Best Practices for Sharing Data, Software and Methods when writing Research Reports\n\nWork done by Luca Gismera Malumbres",
+    "identifier": "10.5281/zenodo.18866740",
+    "keywords": [
+        "Scientific",
+        "Paper",
+        "Future"
+    ],
+    "license": "https://spdx.org/licenses/MIT",
+    "name": "The Scientific Paper of the Future - Luca Gismera",
+    "programmingLanguage": "txt",
+    "version": "0.1"
+}
